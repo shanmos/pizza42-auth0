@@ -1,0 +1,60 @@
+.main-title {
+    color: #D32F2F;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+  }
+  
+  .app-container {
+    background: linear-gradient(135deg, #9A0007 0%, #D32F2F 100%);
+    min-height: 100vh;
+  }
+  
+  .main-card-wrapper {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  }
+  
+  .button.login {
+    background: #D32F2F;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+  }
+  
+  .button.login:hover {
+    background: #9A0007;
+  }
+  .app-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  
+  .main-card-wrapper {
+    max-width: 480px;
+    width: 100%;
+    margin: 60px auto;
+    text-align: center;
+    padding: 48px 40px;
+  }
+  
+  .action-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 24px;
+  }
+  
+  .action-text {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.5;
+  }
